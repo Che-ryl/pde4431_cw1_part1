@@ -12,9 +12,10 @@ The system was developed as part of the PDE4431 Robot Manipulation coursework.
 
 ## Demonstration
 
-[Watch the Simulation Video](YOUR_VIDEO_URL)
+[Watch the Simulation Video](VIDEO_URL)
 
-<!-- Add a screenshot of your RoboDK station here -->
+<img width="1560" height="1296" alt="Screenshot 2026-11-30 172450" src="https://github.com/user-attachments/assets/19162e6a-a734-48f7-8a99-cfa4236d6d59" />
+
 
 ## Key Features
 
